@@ -1,6 +1,6 @@
 --------------------------------------------------------------------------------------------
 
-check folder on PDF files and send then to printer
+the scripts checks every 30 secs a folder on PDF files and send them to printer
 version 0.1
 author info@codeclimber
 
